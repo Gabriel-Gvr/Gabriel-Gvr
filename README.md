@@ -1,37 +1,35 @@
-### Eu sou o Gabriel! Estudante de Ciência da Computação apaixonado por tecnologia e resolução de problemas. 👋
+## Hi, I'm Gabriel Vieira
 
-![Gvr GitHub stats](https://github-readme-stats.vercel.app/api?username=Gabriel-Gvr&show_icons=true&theme=radical)
+Software engineer from Brazil. I build mobile apps and serverless backends for teams that work in the
+field, where the signal is weak, phones are low-end, and losing data is not an option.
 
-### Tecnologias que possuo conhecimento e experiência!
+### Now
 
-<div style="display: inline_block">
-  <img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img align="center" alt="js" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img align="center" alt="nodejs" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img align="center" alt="react" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img align="center" alt="py" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img align="center" alt="django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img align="center" alt="bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img align="center" alt="heroku" src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" />
-  <img align="center" alt="java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img align="center" alt="android" src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-</div><br/>
+**Software Engineer at [Vorotech](https://voro.tech)**, a workplace safety platform used by field
+teams for risk analysis, inspections and PPE control.
 
-### Atualmente trabalhando no provedor de internet Tubaron.
+- **Mobile:** offline-first app built with React and Capacitor. Every change goes into a local queue
+  and syncs when the network comes back, with idempotent retries so nothing is applied twice.
+- **Backend:** REST API on AWS Lambda with Node.js, Express and TypeScript over MySQL, plus scheduled
+  jobs and Slack alerts.
+- **Web:** React dashboard for supervisors and admins.
+- **Android reliability:** traced why Android killed the app while the native camera was open
+  (low memory killer priorities, `oom_score_adj`) and shipped photo recovery, WebView renderer
+  recovery and a short foreground service that keeps the app alive.
 
+### Stack
 
-<!--
-**Gabriel-Gvr/Gabriel-Gvr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-Here are some ideas to get you started:
+### Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Offline-first sync, Android process lifecycle, and making hybrid apps behave like native ones on
+cheap phones.
